@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大・中・小バトル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game">
+    <h1>大・中・小 バトル</h1>
+    <p class="subtitle">サイズを使って相手の駒を攻略しよう！</p>
+
+    <div class="status" id="status">
+      あなたのターン
+    </div>
+
+    <section class="player">
+      <h2>あなた</h2>
+      <div class="pieces" id="playerPieces"></div>
+    </section>
+
+    <section class="board" id="board"></section>
+
+    <section class="player">
+      <h2>CPU</h2>
+      <div class="pieces" id="cpuPieces"></div>
+    </section>
+
+    <p class="message" id="message">
+      駒を選んで盤面をタップしてください。
+    </p>
+
+    <button id="resetButton">もう一度遊ぶ</button>
+
+    <div class="rules">
+      <h3>ルール</h3>
+      <p>・大は中と小を取り除ける。</p>
+      <p>・中は小を取り除ける。</p>
+      <p>・大が相手の駒に挟まれると待機場所に戻る。</p>
+      <p>・同じサイズ同士では取り除けない。</p>
+      <p>・縦・横・斜めに3つ並べると勝利。</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

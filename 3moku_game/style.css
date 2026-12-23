@@ -1,0 +1,181 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px 12px;
+    background: #e9e4d8;
+    color: #30352f;
+    font-family: sans-serif;
+}
+
+.game {
+    max-width: 480px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 13px;
+}
+
+.status {
+    background: #344c3d;
+    color: white;
+    padding: 14px;
+    margin: 20px 0;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.player {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 12px 0;
+}
+
+.player h2 {
+    margin: 5px;
+    font-size: 17px;
+}
+
+.pieces {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    min-height: 65px;
+}
+
+.piece {
+    border: 3px solid transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    transition: 0.15s;
+}
+
+.piece.big {
+    width: 55px;
+    height: 55px;
+    font-size: 13px;
+}
+
+.piece.medium {
+    width: 43px;
+    height: 43px;
+    font-size: 11px;
+}
+
+.piece.small {
+    width: 32px;
+    height: 32px;
+    font-size: 9px;
+}
+
+.player-piece {
+    background: #3676c5;
+}
+
+.cpu-piece {
+    background: #d75b50;
+}
+
+.piece.selected {
+    border-color: #e6b638;
+    transform: scale(1.12);
+}
+
+.piece.used {
+    opacity: 0.2;
+    cursor: default;
+    pointer-events: none;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    width: 100%;
+    max-width: 340px;
+    margin: 20px auto;
+    padding: 10px;
+    background: #b9aa8b;
+    border-radius: 12px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #f7f3e9;
+    border: 2px solid #d0c5ad;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background: #fff3cf;
+}
+
+.cell .piece {
+    cursor: default;
+    pointer-events: none;
+}
+
+.message {
+    min-height: 28px;
+    font-weight: bold;
+    color: #4c614c;
+}
+
+button {
+    border: none;
+    background: #344c3d;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.rules {
+    text-align: left;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.rules h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .board {
+        gap: 5px;
+        padding: 7px;
+    }
+}
